@@ -16,3 +16,8 @@ This wiki centralizes all documentation related to the **IO Beats Treasury**, it
 ---
 
 ✍️ Maintained by the IO Beats Treasury team.  
+
+---
+
+➡️ [Next: Multichain Distribution →](./Multichain-Distribution)
+
