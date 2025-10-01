@@ -19,5 +19,3 @@ This wiki centralizes all documentation related to the **IO Beats Treasury**, it
 
 ---
 
-➡️ [Next: Multichain Distribution →](./Multichain-Distribution)
-
