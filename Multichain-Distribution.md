@@ -34,4 +34,7 @@ Total supply (all chains) = **50B IOB**.
 - [🔍 Audit Reports](./Audit-Reports)
 - [🗳️ Governance & Transparency](./Governance-Transparency)
 
+---
+
+⬅️ [← Home](./Home) | [Next: Safe Architecture →](./Safe-Architecture)
 
