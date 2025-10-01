@@ -1,15 +1,20 @@
-# 💎 IO Beats Treasury Wiki
+# 💎 IO Beats — Treasury Wiki
 
 Welcome to the Treasury Wiki!  
-This space centralizes documentation about:
-
-- Multichain token distribution  
-- Safe architecture & signers  
-- Vesting & locks (Appendix B)  
-- Transparency & audit reports  
+This wiki centralizes all documentation related to the **IO Beats Treasury**, its **multichain architecture**, **token distribution**, and **transparency reports**.
 
 ---
-## Quick Links
-- [Audit Report](https://raw.githubusercontent.com/cyberscope-io/audits/main/iob/audit.pdf)
-- [Treasury Repo](https://github.com/iobeatss/treasury)
+
+## 📑 Sections
+
+- [Multichain Token Distribution](./Multichain-Distribution)
+- [Safe Architecture & Signers](./Safe-Architecture)
+- [Vesting & Locks](./Vesting-and-Locks)
+- [Audit Reports](./Audit-Reports)
+- [Governance & Transparency](./Governance-Transparency)
+
+---
+
+✍️ Maintained by the IO Beats Treasury team.  
+
 
