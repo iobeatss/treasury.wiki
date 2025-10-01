@@ -18,5 +18,5 @@ Signers are spread across founders, core team, and advisors to ensure decentrali
 
 ---
 
-⬅️ [← Multichain Distribution](./Multichain-Distribution) | [Next: Vesting & Locks →](./Vesting-and-Locks)
+⬅️ [← Multichain Distribution](./Multichain-Distribution) | [Next: Vesting & Locks →](./Vesting-&-Locks)
 
