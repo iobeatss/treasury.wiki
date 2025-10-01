@@ -15,3 +15,8 @@ Each chain has its own Safe, e.g.:
 - Hardware wallets: Ledger Nano S / Trezor
 
 Signers are spread across founders, core team, and advisors to ensure decentralization.
+
+---
+
+⬅️ [← Multichain Distribution](./Multichain-Distribution) | [Next: Vesting & Locks →](./Vesting-and-Locks)
+
