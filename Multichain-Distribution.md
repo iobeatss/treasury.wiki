@@ -1,3 +1,13 @@
+## 📌 Navigation
+- [🏠 Home](./Home)
+- [🌐 Multichain Distribution](./Multichain-Distribution)
+- [🛡️ Safe Architecture](./Safe-Architecture)
+- [⏳ Vesting & Locks](./Vesting-and-Locks)
+- [🔍 Audit Reports](./Audit-Reports)
+- [🗳️ Governance & Transparency](./Governance-Transparency)
+
+---
+
 # 🌐 Multichain Token Distribution
 
 The $IOB token is deployed across **5 blockchains** to maximize accessibility and scalability:
@@ -25,10 +35,3 @@ The $IOB token is deployed across **5 blockchains** to maximize accessibility an
 Total supply (all chains) = **50B IOB**.
 ---
 
-## 📌 Navigation
-- [🏠 Home](./Home)
-- [🌐 Multichain Distribution](./Multichain-Distribution)
-- [🛡️ Safe Architecture](./Safe-Architecture)
-- [⏳ Vesting & Locks](./Vesting-and-Locks)
-- [🔍 Audit Reports](./Audit-Reports)
-- [🗳️ Governance & Transparency](./Governance-Transparency)
