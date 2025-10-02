@@ -3,6 +3,6 @@
 - [🏠 Home](./Home)
 - [🌐 Multichain Distribution](./Multichain-Distribution)
 - [🛡️ Safe Architecture](./Safe-Architecture)
-- [⏳ Vesting & Locks](./Vesting-and-Locks)
+- [⏳ Vesting & Locks](./Vesting-&-Locks)
 - [🔍 Audit Reports](./Audit-Reports)
 - [🗳️ Governance & Transparency](./Governance-Transparency)
