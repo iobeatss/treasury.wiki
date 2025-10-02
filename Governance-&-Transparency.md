@@ -12,7 +12,3 @@ IO Beats embraces **DAO principles** and transparency:
 
 Motto:  
 **One Team, One Dream ✨**
-
----
-
-➡️ [Next: Multichain Distribution →](./Multichain-Distribution)
