@@ -5,5 +5,5 @@
 - [🛡️ Safe Architecture](./Safe-Architecture)
 - [⏳ Vesting & Locks](./Vesting-&-Locks)
 - [🔍 Audit Reports](./Audit-Reports)
-- [🗳️ Governance & Transparency](./Governance-Transparency)
+- [🗳️ Governance & Transparency](./Governance-&-Transparency)
 - [🔐 Vault Addresses — Quick View](./Vault-Addresses-—-Quick-View)
