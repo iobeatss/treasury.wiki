@@ -7,11 +7,13 @@ This wiki centralizes all documentation related to the **IO Beats Treasury**, it
 
 ## 📑 Sections
 
-- [Multichain Token Distribution](./Multichain-Distribution)
-- [Safe Architecture & Signers](./Safe-Architecture)
-- [Vesting & Locks](./Vesting-and-Locks)
-- [Audit Reports](./Audit-Reports)
-- [Governance & Transparency](./Governance-Transparency)
+- [🏠 Home](./Home)
+- [🌐 Multichain Distribution](./Multichain-Distribution)
+- [🛡️ Safe Architecture](./Safe-Architecture)
+- [⏳ Vesting & Locks](./Vesting-&-Locks)
+- [🔍 Audit Reports](./Audit-Reports)
+- [🗳️ Governance & Transparency](./Governance-&-Transparency)
+- [🔐 Vault Addresses — Quick View](./Vault-Addresses-—-Quick-View)
 
 ---
 
