@@ -12,4 +12,4 @@ IO Beats smart contracts and treasury architecture have been audited by **Cybers
 
 ---
 
-⬅️ [← Vesting & Locks](./Vesting-and-Locks) | [Next: Governance & Transparency →](./Governance-Transparency)
+⬅️ [← Vesting & Locks](./Vesting-&-Locks) | [Next: Governance & Transparency →](./Governance-Transparency)
