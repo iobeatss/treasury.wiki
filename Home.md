@@ -15,12 +15,5 @@ This wiki centralizes all documentation related to the **IO Beats Treasury**, it
 - [🗳️ Governance & Transparency](./Governance-&-Transparency)
 - [🔐 Vault Addresses — Quick View](./Vault-Addresses-—-Quick-View)
 
----
-
-✍️ Maintained by the IO Beats Treasury team.  
-
----
-
-➡️ [Next: Multichain Distribution →](./Multichain-Distribution)
 
 
