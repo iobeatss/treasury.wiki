@@ -10,7 +10,3 @@ To protect investors and guarantee long-term sustainability:
 Locking platforms used: **UNCX / TeamFinance**.
 
 📄 Detailed distribution tables are available in [Appendix B PDF](./AppendixB).
-
----
-
-⬅️ [← Safe Architecture](./Safe-Architecture) | [Next: Audit Reports →](./Audit-Reports)
