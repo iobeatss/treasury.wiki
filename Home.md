@@ -14,6 +14,4 @@ This wiki centralizes all documentation related to the **IO Beats Treasury**, it
 - [🔍 Audit Reports](./Audit-Reports)
 - [🗳️ Governance & Transparency](./Governance-&-Transparency)
 - [🔐 Vault Addresses — Quick View](./Vault-Addresses-—-Quick-View)
-
-
-
+- [🪪 Transparency Reports Index](./Transparency-Reports-Index)
