@@ -7,3 +7,5 @@
 - [🔍 Audit Reports](./Audit-Reports)
 - [🗳️ Governance & Transparency](./Governance-&-Transparency)
 - [🔐 Vault Addresses — Quick View](./Vault-Addresses-—-Quick-View)
+- [🪪 Transparency Reports Index](./Transparency-Reports-Index)
+
