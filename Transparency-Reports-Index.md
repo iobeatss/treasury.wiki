@@ -49,6 +49,18 @@ cross-chain Safe verification, and explorer proofs (Etherscan, BscScan, PolygonS
 
 ---
 
+## 💥 Community & Presale Reports
+
+| Report | Version | Date | Link |
+|--------|----------|------|------|
+| **IO Beats Presale — BeatsApe Genesis Overview** | v1.0 | Oct 2025 | [PDF](https://github.com/iobeatss/treasury/blob/main/docs/transparency/IOB_Presale_BeatsApe_v1.0.pdf) |
+
+> 💡 *This report outlines the presale structure and BeatsApe NFT synergy —  
+including tiered allocations, Sablier yield flows, community reward systems, and on-chain verifications.  
+All presale data is secured by multisig and validated via Cyberscope.*
+
+---
+
 ## 🔗 Related Resources
 
 - 🌐 **Website:** https://iobeats.com  
