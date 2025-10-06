@@ -12,7 +12,7 @@
 [![Payroll Infrastructure](https://img.shields.io/badge/Payroll%20Infrastructure-v1.0-blueviolet.svg)](./docs/IOB_Payroll_Infrastructure_v1.0.pdf)
 [![Academy Preview](https://img.shields.io/badge/Academy%20Preview-v1.0-9b59b6.svg)](./docs/IOB_Academy_Preview_v1.0.pdf)
 
-# 💎 IO Beats — Treasury Wiki
+# 💎 IO Beats — Treasury
 
 Welcome to the Treasury Wiki!  
 This wiki centralizes all documentation related to the **IO Beats Treasury**, its **multichain architecture**, **token distribution**, and **transparency reports**.
