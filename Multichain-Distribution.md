@@ -23,5 +23,3 @@ The $IOB token is deployed across **5 blockchains** to maximize accessibility an
   - Ecosystem Incentives: 5%
 
 Total supply (all chains) = **50B IOB**.
-
----
