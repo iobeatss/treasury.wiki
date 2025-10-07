@@ -1,25 +1,24 @@
-# 🌐 Multichain Token Distribution
-
-The $IOB token is deployed across **5 blockchains** to maximize accessibility and scalability:
-
-- Ethereum (ERC-20)
-- BNB Chain (BEP-20)
-- Polygon
-- Base (Coinbase L2)
-- Arbitrum
 
 ---
 
-## 📊 Tokenomics (per chain)
+# 🛠️ Comment mettre à jour la page wiki
 
-- Total supply per chain: **10B IOB**
-- Categories:
-  - Community Reserve: 35%
-  - Team & Early Contributors: 20%
-  - Liquidity: 15%
-  - Staking Rewards: 10%
-  - Founders: 10%
-  - Partners & Advisors: 5%
-  - Ecosystem Incentives: 5%
+### Méthode 1 — Interface web (simple)
+1) Ouvre la page : `https://github.com/iobeatss/treasury/wiki/Multichain-Distribution`  
+2) Clique **Edit** (crayon).  
+3) Remplace tout par le **bloc ci-dessus**.  
+4) **Summary** : `Update: Multichain Distribution (10B per chain, total 50B)` → **Save Page**.
 
-Total supply (all chains) = **50B IOB**.
+### Méthode 2 — Via Git (wiki en dépôt)
+```bash
+# Cloner le wiki
+git clone https://github.com/iobeatss/treasury.wiki.git
+cd treasury.wiki
+
+# Éditer la page
+$EDITOR "Multichain-Distribution.md"   # colle le nouveau contenu
+
+# Commit + push
+git add Multichain-Distribution.md
+git commit -m "docs(wiki): update Multichain Distribution to 10B per chain (total 50B)"
+git push
